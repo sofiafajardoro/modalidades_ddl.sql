@@ -1,0 +1,20 @@
+# Actividad Modelado ER y Normalización
+
+Este proyecto incluye el diseño y modelado de tres sistemas:
+
+1. Sistema de Envío de Encomiendas
+2. Sistema de Venta Retail
+3. Sistema Administrador de Cuentas Bancarias
+
+Se realizó:
+
+- Identificación de entidades y relaciones
+- Definición de cardinalidades
+- Normalización hasta 3FN
+- Implementación en SQL con claves primarias y foráneas
+- Aplicación de restricciones (NOT NULL, UNIQUE, CHECK)
+
+El proyecto incluye:
+- Diagramas ER en formato PNG/PDF
+- Script SQL con DDL completo
+- Consultas básicas de verificación
